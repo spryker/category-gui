@@ -210,6 +210,8 @@ class CategoryGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CategoryGuiExtension\Dependency\Plugin\CategoryFormPluginInterface>
      */
     protected function getCategoryFormPlugins(): array
@@ -227,6 +229,8 @@ class CategoryGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CategoryGuiExtension\Dependency\Plugin\CategoryFormTabExpanderPluginInterface>
      */
     protected function getCategoryFormTabExpanderPlugins(): array
@@ -244,6 +248,8 @@ class CategoryGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CategoryGuiExtension\Dependency\Plugin\CategoryRelationReadPluginInterface>
      */
     protected function getCategoryRelationReadPlugins(): array
@@ -270,6 +276,8 @@ class CategoryGuiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @throws \Spryker\Zed\CategoryGui\Exception\MissingStoreRelationFormTypePluginException
      *
      * @return \Spryker\Zed\Kernel\Communication\Form\FormTypeInterface
