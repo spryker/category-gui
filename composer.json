@@ -5,7 +5,7 @@
     "license": "proprietary",
     "require": {
         "php": ">=8.3",
-        "spryker/category": "^5.15.0",
+        "spryker/category": "^5.28.1",
         "spryker/category-gui-extension": "^1.0.0",
         "spryker/gui": "^3.54.0 || ^4.0.0 || ^5.8.0",
         "spryker/kernel": "^3.30.0",

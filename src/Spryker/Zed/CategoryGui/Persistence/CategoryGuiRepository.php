@@ -92,6 +92,7 @@ class CategoryGuiRepository extends AbstractRepository implements CategoryGuiRep
             ->withColumn(SpyCategoryAttributeTableMap::COL_NAME, static::CHILDREN_CATEGORY_ATTRIBUTE_NAME)
             ->withColumn(SpyCategoryNodeTableMap::COL_ID_CATEGORY_NODE, static::CHILDREN_ID_CATEGORY_NODE)
             ->orderBy(SpyCategoryNodeTableMap::COL_NODE_ORDER, Criteria::DESC)
+            ->orderBy(SpyCategoryNodeTableMap::COL_ID_CATEGORY_NODE)
             ->select([static::CHILDREN_ID_CATEGORY_NODE, static::CHILDREN_CATEGORY_ATTRIBUTE_NAME])
             ->find();
 
